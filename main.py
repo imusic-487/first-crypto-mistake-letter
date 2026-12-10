@@ -16,9 +16,9 @@ LETTER = (
     "money you hope to win back, not money you'll need next month \u2014 "
     "money that could vanish tomorrow and your life would still be fine.\n\n"
     "You didn't lose your judgment. You paid for a lesson most of us pay "
-    "for, and what you learned stays even though the money is gone. Take a "
-    "breath, step away, and when you're ready, start small and "
-    "slow. You've got this \u2014 and I've got you."
+    "for. The money is gone, but what you learned stays. Take a breath, "
+    "step away, and when you're ready, start small and slow. You've got "
+    "this \u2014 and I've got you."
 )
 
 
