@@ -2,7 +2,7 @@
 
 Deterministic, stdlib only, no network, no randomness, no time.
 Writes the letter to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to
-./output/entry.txt only if reading the env var raises OSError.
+./output/entry.txt only if reading the env var raises OSError or KeyError.
 """
 
 import os
@@ -25,7 +25,7 @@ LETTER = (
 def main() -> None:
     try:
         out_dir = os.environ["MAKEFUN_OUTPUT_DIR"]
-    except OSError:
+    except (OSError, KeyError):
         out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
